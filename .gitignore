@@ -1,0 +1,19 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Bancos de dados e artefatos locais do MLflow e Prefect
+mlflow.db
+mlflow.db-journal
+mlartifacts/
+mlruns/
+prefect_home/
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+
